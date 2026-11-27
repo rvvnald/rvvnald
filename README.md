@@ -10,7 +10,7 @@ En mis proyectos académicos he trabajado con SQL y PostgreSQL, para modelar dat
 
 Diseñé en equipo una base de datos de 10 tablas para relacionar componentes de PC, requisitos de videojuegos y presupuestos de usuarios. El repositorio incluye el esquema, datos de ejemplo y consultas para comparar ofertas y estimar el costo de una configuración.
 
-### [Visualización del Ecosistema I+D+i UAH]([https://github.com/Hanyer001/Pagina_cliente](https://github.com/Hanyer001/Visualizacion-Ecosistema-I-D-i-UAH))
+### [Visualización del Ecosistema I+D+i UAH](https://github.com/Hanyer001/Visualizacion-Ecosistema-I-D-i-UAH)
 
 Colaboré en un prototipo web para la Dirección de Innovación y Transferencia UAH que permite explorar redes de investigadores y proyectos. Participé en el levantamiento de requisitos y su documentación según IEEE 830, con criterios de verificación y una matriz de trazabilidad.
 
